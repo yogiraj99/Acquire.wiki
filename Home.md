@@ -1,2 +1,2 @@
 # Acquire
-### [Rules](Rules):
+### [Rules For Acquire](Rules-For-Acquire):
